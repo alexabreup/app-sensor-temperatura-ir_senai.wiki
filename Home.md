@@ -2,7 +2,7 @@
 
 Documentação do aplicativo de monitoramento de temperatura para amassadeiras industriais G.Paniz AE25G2.
 
-<img src="public/img/UNISENAI.png" alt="Logo UNISENAI" width="300">
+<img src="[public/img/UNISENAI.png](https://github.com/alexabreup/app-sensor-temperatura-ir_senai/blob/main/public/img/UNISENAI.png)" alt="Logo UNISENAI" width="300">
 
 ## Visão geral
 
